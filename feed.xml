@@ -3,12 +3,32 @@
     <title>Cloudflare Test</title>
     <link href="https://github.com/snavekram/TiiP/feed.xml" rel="self" />
     <link href="https://github.com/snavekram/TiiP" />
-    <updated>2026-12-10T16:01:53+00:00</updated>
+    <updated>2026-12-10T16:04:48+00:00</updated>
     <author>
         <name>Mark Evans</name>
     </author>
     <id>https://github.com/snavekram/TiiP</id>
 
+    <entry>
+        <title>Simple</title>
+        <author>
+            <name>Mark Evans</name>
+        </author>
+        <link href="https://github.com/snavekram/TiiP/simple.html"/>
+        <id>https://github.com/snavekram/TiiP/simple.html</id>
+
+        <updated>2026-12-10T16:04:48+00:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Hello World!
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Hello World!</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>This is interesting, perhaps?</title>
         <author>
