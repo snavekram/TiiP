@@ -3,7 +3,7 @@
     <title>Cloudflare Test</title>
     <link href="https://github.com/snavekram/TiiP/feed.xml" rel="self" />
     <link href="https://github.com/snavekram/TiiP" />
-    <updated>2026-11-16T15:55:07+00:00</updated>
+    <updated>2026-12-10T15:57:20+00:00</updated>
     <author>
         <name>Mark Evans</name>
     </author>
@@ -17,6 +17,7 @@
         <link href="https://github.com/snavekram/TiiP/this-is-interesting-perhaps.html"/>
         <id>https://github.com/snavekram/TiiP/this-is-interesting-perhaps.html</id>
         <media:content url="https://github.com/snavekram/TiiP/media/posts/1/Screenshot-From-2026-11-16-15-53-00.png" medium="image" />
+            <category term="TiiPTest"/>
 
         <updated>2026-11-16T15:55:07+00:00</updated>
             <summary type="html">
