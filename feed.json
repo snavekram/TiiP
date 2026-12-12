@@ -5,6 +5,7 @@
     "home_page_url": "https://snavekram.github.io/TiiP",
     "feed_url": "https://snavekram.github.io/TiiP/feed.json",
     "user_comment": "",
+    "icon": "https://snavekram.github.io/TiiP/media/website/TiiPLogo.png",
     "author": {
         "name": "Mark Evans"
     },
@@ -12,16 +13,16 @@
         {
             "id": "https://snavekram.github.io/TiiP/simple.html",
             "url": "https://snavekram.github.io/TiiP/simple.html",
-            "title": "Simple",
-            "summary": "Hello World!",
-            "content_html": "<p>Hello World!</p>",
+            "title": "Simple Post",
+            "summary": "Hello World! Show a fantastic page",
+            "content_html": "<p>Hello World!</p>\n<p> </p>\n<p><a href=\"https://snavekram.github.io/TiiP/tiip-publii-page.html\">Show a fantastic page</a></p>",
             "author": {
                 "name": "Mark Evans"
             },
             "tags": [
             ],
             "date_published": "2026-12-10T16:04:48+00:00",
-            "date_modified": "2026-12-10T16:04:48+00:00"
+            "date_modified": "2026-12-12T21:31:24+00:00"
         },
         {
             "id": "https://snavekram.github.io/TiiP/this-is-interesting-perhaps.html",
