@@ -1,2 +1,3 @@
 User-agent: *
 Disallow:
+Sitemap: https://snavekram.github.io/TiiP/sitemap.xml
